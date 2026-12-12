@@ -1,10 +1,15 @@
 # Publishes the static web app to GitHub Pages so anyone can use it anonymously.
 #
-# One-time setup: Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
-# It runs manually until then; once Pages is enabled, add a `push: branches: [main]` trigger.
+# Setup: Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+# Redeploys automatically after every successful CI run on a push to main, and can still be run
+# by hand from the Actions tab.
 name: Deploy web app
 
 on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -18,12 +23,20 @@ concurrency:
 
 jobs:
   deploy:
+    # Only after a green CI run for a push to main (never for pull requests); manual runs always go.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          # deploy exactly the commit CI just verified (workflow_run otherwise checks out main's tip)
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-node@v7
         with:
           node-version: 24
