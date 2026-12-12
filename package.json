@@ -1,0 +1,38 @@
+{
+  "name": "payslippy",
+  "version": "1.0.0",
+  "description": "Parser for Danish payslips (lønseddel) from the Intega/Visma template",
+  "type": "module",
+  "bin": {
+    "payslippy": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "parse": "node dist/cli.js",
+    "test": "tsc && node --test dist/test/*.test.js",
+    "sample": "tsc && node dist/test/writeSample.js",
+    "typecheck:web": "tsc -p web",
+    "build:web": "tsc && node scripts/build-web.mjs",
+    "serve": "node scripts/serve.mjs",
+    "lint": "oxlint --type-aware --deny-warnings",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit && tsc -p web",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}

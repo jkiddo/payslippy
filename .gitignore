@@ -1,0 +1,9 @@
+node_modules/
+dist/
+samples/*.jpg
+samples/*.jpeg
+samples/pdf/
+.DS_Store
+__pycache__
+web-dist/
+.playwright-mcp/

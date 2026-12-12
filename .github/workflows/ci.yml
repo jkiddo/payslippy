@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  typescript:
+    name: TypeScript tests and web build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Lint (type-aware)
+        run: npm run lint
+      - name: Check formatting
+        run: npm run format:check
+      - name: Build and run the tests
+        run: npm test
+      - name: Type-check the browser app
+        run: npm run typecheck:web
+      - name: Build the static web app
+        run: npm run build:web
+      - name: Check the bundle contains everything the page needs
+        run: |
+          for f in index.html style.css app.js pdf.worker.js demo/demo-2026-11.pdf; do
+            test -s "web-dist/$f" || { echo "missing web-dist/$f"; exit 1; }
+          done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: web-dist
+          path: web-dist
+          if-no-files-found: error

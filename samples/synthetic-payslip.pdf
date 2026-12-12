@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2020 >>
+stream
+BT /F1 10 Tf 1 0 0 1 40 803.50 Tm (Acme ApS) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 791.50 Tm (Vejen 1) Tj ET
+BT /F1 10 Tf 1 0 0 1 320 803.50 Tm (Medarbejdernr : 1234) Tj ET
+BT /F1 10 Tf 1 0 0 1 320 791.50 Tm (CPR nr : ) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 733.50 Tm (Jens Jensen) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 721.50 Tm (Gade 2) Tj ET
+BT /F1 10 Tf 1 0 0 1 200 709.50 Tm (Bilag 77) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 673.50 Tm (Lønseddel perioden 1. november 2026 - 30. november 2026) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 643.50 Tm (Specifikation) Tj ET
+BT /F1 10 Tf 1 0 0 1 252 643.50 Tm (Grundlag) Tj ET
+BT /F1 10 Tf 1 0 0 1 318 643.50 Tm (Enheder) Tj ET
+BT /F1 10 Tf 1 0 0 1 396 643.50 Tm (Sats) Tj ET
+BT /F1 10 Tf 1 0 0 1 470 643.50 Tm (Beløb) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 628.50 Tm (1000 Månedsløn) Tj ET
+BT /F1 10 Tf 1 0 0 1 446 628.50 Tm (50.000,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 616.50 Tm (8250 A-skat af løn) Tj ET
+BT /F1 10 Tf 1 0 0 1 246 616.50 Tm (40.000,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 390 616.50 Tm (44,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 440 616.50 Tm (17.600,00-) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 604.50 Tm (8100 ATP A-sats) Tj ET
+BT /F1 10 Tf 1 0 0 1 324 604.50 Tm (160,33) Tj ET
+BT /F1 10 Tf 1 0 0 1 464 604.50 Tm (99,00-) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 592.50 Tm (3000 Værdi af fri bil) Tj ET
+BT /F1 10 Tf 1 0 0 1 172 592.50 Tm (3.500,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 580.50 Tm (3810 Feriefri F0126) Tj ET
+BT /F1 10 Tf 1 0 0 1 330 580.50 Tm (1,00-) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 563.50 Tm (Overført til AP pension) Tj ET
+BT /F1 10 Tf 1 0 0 1 452 563.50 Tm (3.000,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 551.50 Tm (Overført via NemKonto disp. dato 30-11-2026) Tj ET
+BT /F1 10 Tf 1 0 0 1 446 551.50 Tm (25.000,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 523.50 Tm (Pension egen 33.000,00 Indv ferieår DG 12,50 Tidl ferieår DG 3,00) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 511.50 Tm (Feriefridage 2,10 Ferieberet.løn 1235.439,42) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 493.50 Tm (Saldoen på lønsedlen er forskudt) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 33.50 Tm (123456 78901M) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000210 00000 n 
+0000000231 00000 n 
+0000000357 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2429
+%%EOF

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+web-dist/
+samples/
+package-lock.json
+.playwright-mcp/
+.github/modernize/
+__pycache__/

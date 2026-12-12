@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+    Enforced privacy: the page may only load its own files. It has no way to send your payslips
+    anywhere -- connect-src 'self' is only there for the built-in demo PDFs.
+  -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Payslippy</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%23257de0%27/%3E%3Crect x=%273%27 y=%278%27 width=%273%27 height=%275%27 fill=%27white%27/%3E%3Crect x=%277%27 y=%276%27 width=%273%27 height=%277%27 fill=%27white%27/%3E%3Crect x=%2711%27 y=%274%27 width=%273%27 height=%279%27 fill=%27white%27/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Payslippy</h1>
+        <p class="lede">
+          Drop in your Danish payslips (lønsedler) and see what reached your bank account, how much
+          went to tax, what went into your pension, and how much holiday you have left.
+        </p>
+        <p class="privacy">
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M8 1.5a3 3 0 0 0-3 3V7H4.5A1.5 1.5 0 0 0 3 8.5v5A1.5 1.5 0 0 0 4.5 15h7a1.5 1.5 0 0 0 1.5-1.5v-5A1.5 1.5 0 0 0 11.5 7H11V4.5a3 3 0 0 0-3-3Zm-1.5 3a1.5 1.5 0 0 1 3 0V7h-3V4.5Z"
+            />
+          </svg>
+          <span
+            ><strong>Private and anonymous.</strong> Your PDFs are read inside this browser tab.
+            Nothing is uploaded, there is no account, and the page is not allowed to make network
+            requests.</span
+          >
+        </p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="intake" aria-labelledby="intake-h">
+        <h2 id="intake-h" class="visually-hidden">Add payslips</h2>
+        <label class="dropzone" id="dropzone">
+          <input id="file-input" type="file" accept="application/pdf,.pdf" multiple />
+          <span class="dz-title"
+            >Drop payslip PDFs here, or <span class="link">choose files</span></span
+          >
+          <span class="dz-hint"
+            >Add several months to see them side by side. Works with Intega/Visma payslips.</span
+          >
+        </label>
+        <div class="actions">
+          <button type="button" id="demo-btn" class="btn">Try with demo payslips</button>
+          <button type="button" id="clear-btn" class="btn btn-quiet" hidden>
+            Clear everything
+          </button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <ul id="errors" class="errors" role="alert"></ul>
+      </section>
+
+      <div id="results" hidden></div>
+    </main>
+
+    <footer class="page-foot">
+      <div class="wrap">
+        <p>
+          The holiday balance on a payslip lags the time-registration system, so your real balance
+          can differ. Pension figures are read from the pension rows and checked against the
+          transfer line; if they don't add up you'll see a warning. This is an unofficial reader,
+          not financial advice.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
