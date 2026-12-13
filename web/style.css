@@ -99,6 +99,46 @@ p {
   border-radius: 4px;
 }
 
+/* "Fork me on GitHub" corner ribbon: inline SVG, so the page still loads nothing from elsewhere */
+.fork-ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 10;
+  width: 149px;
+  height: 149px;
+  overflow: hidden;
+  line-height: 0;
+}
+.fork-ribbon svg {
+  display: block;
+}
+.fork-ribbon .band {
+  fill: var(--accent);
+}
+.fork-ribbon:hover .band,
+.fork-ribbon:focus-visible .band {
+  fill: var(--series-1);
+}
+.fork-ribbon .label {
+  fill: #ffffff;
+  font:
+    700 13px/1 system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+@media (max-width: 640px) {
+  .fork-ribbon {
+    width: 100px;
+    height: 100px;
+  }
+  .fork-ribbon svg {
+    width: 100px;
+    height: 100px;
+  }
+}
+
 .page-head {
   background: var(--surface-1);
   border-bottom: 1px solid var(--border);
